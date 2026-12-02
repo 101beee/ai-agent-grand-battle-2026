@@ -25,10 +25,10 @@ def read_results(path):
                 raise ValueError(f"{line}행: 팀명은 비어 있거나 중복, Markdown 특수문자를 포함할 수 없습니다.")
             try:
                 solved = int(row["solved"])
-                seconds = Decimal(row["elapsed_seconds"])
+                seconds = Decimal(row["elapsed_seconds"]) if row["elapsed_seconds"] else None
             except (ValueError, InvalidOperation) as exc:
                 raise ValueError(f"{line}행: 해결 수는 정수, 시간은 초 단위 숫자여야 합니다.") from exc
-            if solved < 0 or not seconds.is_finite() or seconds < 0:
+            if not 0 <= solved <= 7 or seconds is not None and (not seconds.is_finite() or seconds < 0):
                 raise ValueError(f"{line}행: 해결 수와 시간은 유한한 0 이상의 값이어야 합니다.")
             url = row["presentation_url"]
             if url:
@@ -39,7 +39,7 @@ def read_results(path):
             rows.append((team, solved, seconds, url))
     if len(rows) > 7:
         raise ValueError("참가팀 수는 최대 7팀입니다.")
-    return sorted(rows, key=lambda r: (-r[1], r[2], r[0]))
+    return sorted(rows, key=lambda r: (-r[1], r[2] if r[2] is not None else Decimal('Infinity'), r[0]))
 
 
 def table(rows, language="en"):
@@ -57,7 +57,8 @@ def table(rows, language="en"):
             rank = index
         previous = key
         link = f"[{label}]({url})" if url else ""
-        lines.append(f"| {rank} | {team} | {solved} | {seconds:f}{unit} | {link} |")
+        elapsed = f"{seconds:f}{unit}" if seconds is not None else ""
+        lines.append(f"| {rank} | {team} | {solved} | {elapsed} | {link} |")
     lines.extend(["|  |  |  |  |  |"] * (7 - len(rows)))
     return "\n".join(lines)
 

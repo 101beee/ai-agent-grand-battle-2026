@@ -12,7 +12,7 @@ Seoul National University | Topic Exploration Seminar 2
 
 December 2, 2026, 2:00 PM KST | Building 220, Room 201
 
-[Rulebook](docs/RULEBOOK.md) | [Setup](docs/SETUP.md) | [Agent Architecture](docs/ARCHITECTURE.md) | [Submission](docs/SUBMISSION.md) | [Leaderboard](leaderboard/README.md)
+[Rulebook](docs/RULEBOOK.md) | [Setup](docs/SETUP.md) | [Agent Architecture](docs/ARCHITECTURE.md) | [Submission](docs/SUBMISSION.md) | [Leaderboard](leaderboard/README.md) | [Testing UI](test_environment/README.md) | [Results Presentation](presentation/README.md)
 
 <img src="assets/poster.jpg" alt="AI Agent Grand Battle 2026 poster" width="460">
 
@@ -23,6 +23,15 @@ December 2, 2026, 2:00 PM KST | Building 220, Room 201
 AI Agent Grand Battle challenges teams to build agents that understand a text goal and use tools to complete it. Each team develops a system that reasons with local models, executes the required actions, and checks the results.
 
 The competition tests decision making in unfamiliar situations and the ability to connect tools to complete a task.
+
+## Competition Tools
+
+| Tool | Open | Usage |
+|---|---|---|
+| Agent testing UI | [test_environment](test_environment/README.md) | Team selection, chat, TEST LIBRARY, input previews, selected-task queue, logs and artifacts |
+| Results presentation | [presentation](presentation/README.md) | Reveal each team's O/X result, then show the medal podium and final standings |
+| Portable presentation | [Download ZIP](presentation/AI_AGENT_results_portable.zip) | Extract and open the HTML in a browser; works offline |
+| Teaching assistant problem book | [PDF with answers, Korean](materials/teacher-problems-with-answers.KR.pdf) | Seven questions in easy, medium, hard and hidden order |
 
 ## Schedule
 
@@ -87,16 +96,18 @@ Each team submits one problem that its own agent can solve and that is expected 
 <!-- LEADERBOARD:START -->
 | Rank | Team | Solved | Execution Time | Presentation / Demo |
 |:---:|---|:---:|:---:|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 1 | 3조 라온 | 7 |  |  |
+| 2 | 5조 숀 | 5 |  |  |
+| 2 | 6조 오합지졸 | 5 |  |  |
+| 4 | 7조 나는돼지 | 4 |  |  |
+| 5 | 2조 사인사색 | 3 |  |  |
+| 6 | 1조 해밀 | 0 |  |  |
+| 6 | 4조 치킨 | 0 |  |  |
 <!-- LEADERBOARD:END -->
 
-[Full leaderboard](leaderboard/README.md)
+The final standings cover seven questions, worth one point each. Equal scores share a rank.
+
+[Full leaderboard and O/X results](leaderboard/README.md)
 
 ## Directory Layout
 
@@ -108,6 +119,9 @@ Each team submits one problem that its own agent can solve and that is expected 
 ├── assets/               # Competition poster
 ├── docs/                 # Rules and participant instructions in English and Korean
 ├── leaderboard/          # Competition results
+├── presentation/         # Offline results show and its source
+├── test_environment/     # Local testing UI and execution infrastructure
+├── materials/            # Teaching assistant problem book
 ├── scripts/              # Leaderboard generation and repository checks
 └── tests/                # Behavior checks
 ```

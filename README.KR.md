@@ -12,7 +12,7 @@
 
 2026년 12월 2일 수요일 오후 2시 | 220동 201호
 
-[룰북](docs/RULEBOOK.KR.md) | [설치 및 실행](docs/SETUP.KR.md) | [에이전트 구조](docs/ARCHITECTURE.KR.md) | [제출 안내](docs/SUBMISSION.KR.md) | [리더보드](leaderboard/README.KR.md)
+[룰북](docs/RULEBOOK.KR.md) | [설치 및 실행](docs/SETUP.KR.md) | [에이전트 구조](docs/ARCHITECTURE.KR.md) | [제출 안내](docs/SUBMISSION.KR.md) | [리더보드](leaderboard/README.KR.md) | [테스트 화면](test_environment/README.KR.md) | [결과 발표](presentation/README.KR.md)
 
 <img src="assets/poster.jpg" alt="AI Agent Grand Battle 2026 포스터" width="460">
 
@@ -23,6 +23,15 @@
 AI Agent Grand Battle은 텍스트로 주어진 목표를 이해하고 도구를 사용해 문제를 해결하는 에이전트 대회입니다. 참가팀은 로컬 모델로 상황을 판단하고, 필요한 작업을 실행하며, 그 결과를 확인하는 시스템을 개발합니다.
 
 처음 보는 문제에 대응하는 판단력과 여러 도구를 연결해 목표를 완수하는 능력을 겨룹니다.
+
+## 대회 도구
+
+| 도구 | 바로가기 | 용도 |
+|---|---|---|
+| 에이전트 테스트 화면 | [test_environment](test_environment/README.KR.md) | 조 선택, 채팅, TEST LIBRARY, 입력 파일 미리보기, 선택 문제 순차 실행, 로그와 결과 파일 확인 |
+| 결과 발표 화면 | [presentation](presentation/README.KR.md) | 조별 O/X를 차례로 공개하고 메달 단상과 최종 순위 표시 |
+| 휴대용 발표 파일 | [ZIP 다운로드](presentation/AI_AGENT_results_portable.zip) | 압축을 풀고 HTML을 브라우저에서 실행, 오프라인 사용 가능 |
+| 조교 문제집 | [문제와 정답 PDF](materials/teacher-problems-with-answers.KR.pdf) | 하, 중, 상, 히든 순서로 구성한 7문항 |
 
 ## 일정
 
@@ -87,16 +96,18 @@ python agents/tool_agent/main.py "위키백과에서 서울대학교를 찾아 �
 <!-- LEADERBOARD:START -->
 | 순위 | 팀명 | 해결 문제 수 | 수행 시간 | 발표 / 시연 |
 |:---:|---|:---:|:---:|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 1 | 3조 라온 | 7 |  |  |
+| 2 | 5조 숀 | 5 |  |  |
+| 2 | 6조 오합지졸 | 5 |  |  |
+| 4 | 7조 나는돼지 | 4 |  |  |
+| 5 | 2조 사인사색 | 3 |  |  |
+| 6 | 1조 해밀 | 0 |  |  |
+| 6 | 4조 치킨 | 0 |  |  |
 <!-- LEADERBOARD:END -->
 
-[전체 리더보드](leaderboard/README.KR.md)
+최종 결과는 문제당 1점, 7점 만점이며 동점 팀은 공동 순위로 표시합니다.
+
+[전체 리더보드와 문제별 O/X](leaderboard/README.KR.md)
 
 ## 디렉토리
 
@@ -108,6 +119,9 @@ python agents/tool_agent/main.py "위키백과에서 서울대학교를 찾아 �
 ├── assets/               # 대회 포스터
 ├── docs/                 # 규정과 참가 안내
 ├── leaderboard/          # 대회 결과
+├── presentation/         # 오프라인 결과 발표와 소스
+├── test_environment/     # 로컬 테스트 화면과 실행 기반 코드
+├── materials/            # 조교 문제집
 ├── scripts/              # 리더보드 관리와 저장소 검사
 └── tests/                # 동작 검증
 ```
