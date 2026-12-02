@@ -96,13 +96,13 @@ Each team submits one problem that its own agent can solve and that is expected 
 <!-- LEADERBOARD:START -->
 | Rank | Team | Solved | Execution Time | Presentation / Demo |
 |:---:|---|:---:|:---:|---|
-| 1 | 3조 라온 | 7 |  |  |
-| 2 | 5조 숀 | 5 |  |  |
-| 2 | 6조 오합지졸 | 5 |  |  |
-| 4 | 7조 나는돼지 | 4 |  |  |
-| 5 | 2조 사인사색 | 3 |  |  |
-| 6 | 1조 해밀 | 0 |  |  |
-| 6 | 4조 치킨 | 0 |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 <!-- LEADERBOARD:END -->
 
 The final standings cover seven questions, worth one point each. Equal scores share a rank.
