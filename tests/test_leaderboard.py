@@ -33,6 +33,17 @@ class LeaderboardTests(unittest.TestCase):
             with self.subTest(body=body), self.assertRaises(ValueError):
                 self.read(body)
 
+    def test_missing_times_share_rank_and_stay_blank(self):
+        rows = self.read("5조 숀,5,,\n6조 오합지졸,5,,\n7조 나는돼지,4,,\n")
+        rendered = lb.table(rows)
+        self.assertEqual(rendered.count("| 1 |"), 2)
+        self.assertIn("| 1 | 5조 숀 | 5 |  |", rendered)
+        self.assertIn("| 3 | 7조 나는돼지", rendered)
+
+    def test_score_cannot_exceed_seven(self):
+        with self.assertRaises(ValueError):
+            self.read("team,8,,\n")
+
     def test_english_and_korean_results_keep_the_same_scores(self):
         rows = self.read("TeamA,3,12.5,https://example.com/demo\n")
         english, korean = lb.table(rows, "en"), lb.table(rows, "ko")
