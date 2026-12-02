@@ -1,0 +1,12 @@
+{
+  "team-01": {
+    "id": "team-01",
+    "student": "팀 제출본",
+    "variant": "team-01",
+    "code_dir": "/path/to/private-submissions/team-01/code",
+    "project_dir": "/path/to/private-submissions/team-01/code",
+    "env_dir": "/path/to/private-submissions/team-01/venv",
+    "python": "/path/to/private-submissions/team-01/venv/bin/python",
+    "entry": "agent.py"
+  }
+}
