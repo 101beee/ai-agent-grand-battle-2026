@@ -29,7 +29,7 @@ The repository includes the interface and question catalog. Agent execution requ
 5. Check questions in the batch panel and select **Run selected questions**. Only those questions run, in catalog order, after the previous process has finished and cleaned up.
 6. Use **Stop** or **Stop all** to end execution. **Clear all history** moves completed records into local recovery storage.
 
-The runner makes a fresh copy from the preserved source for each question. The UI displays the submitted agent's output and does not supply answers or repair the agent. There is no application-level task deadline. Existing limits inside submitted agents remain part of their code.
+The runner makes a fresh copy from the preserved source for each question. The UI displays the submitted agent's output and does not supply answers or repair the agent.
 
 ## Connect a Configured Execution Environment
 
