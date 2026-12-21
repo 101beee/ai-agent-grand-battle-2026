@@ -126,6 +126,8 @@ python agents/tool_agent/main.py "위키백과에서 서울대학교를 찾아 �
 └── tests/                # 동작 검증
 ```
 
+<img src="assets/%EC%A3%BC%ED%83%90%EC%84%B82026_%EC%A2%85%EA%B0%95%EB%8B%A8%EC%82%AC%EC%A7%84.jpg" alt="2026 주제탐구세미나2 종강 단체사진" width="100%">
+
 ## 문의
 
 | 담당자 | 이메일 |
