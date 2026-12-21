@@ -126,6 +126,8 @@ The final standings cover seven questions, worth one point each. Equal scores sh
 └── tests/                # Behavior checks
 ```
 
+<img src="assets/%EC%A3%BC%ED%83%90%EC%84%B82026_%EC%A2%85%EA%B0%95%EB%8B%A8%EC%82%AC%EC%A7%84.jpg" alt="2026 seminar class group photo" width="100%">
+
 ## Contact
 
 | Teaching Assistant | Email |
