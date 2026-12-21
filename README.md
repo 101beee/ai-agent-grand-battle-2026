@@ -94,15 +94,15 @@ Each team submits one problem that its own agent can solve and that is expected 
 ## Leaderboard
 
 <!-- LEADERBOARD:START -->
-| Rank | Team | Solved | Execution Time | Presentation / Demo |
-|:---:|---|:---:|:---:|---|
-| 1 | 3조 라온 | 7 |  |  |
-| 2 | 5조 숀 | 5 |  |  |
-| 2 | 6조 오합지졸 | 5 |  |  |
-| 4 | 7조 나는돼지 | 4 |  |  |
-| 5 | 2조 사인사색 | 3 |  |  |
-| 6 | 1조 해밀 | 0 |  |  |
-| 6 | 4조 치킨 | 0 |  |  |
+| Rank | Team | Team Members | Solved | Execution Time | Presentation / Demo |
+|:---:|---| --- |:---:|:---:|---|
+| 1 | 3조 라온 | KWON O Sung, SON YOUNGMIN, KIM Myeongji, KIM Yoonhu | 7 |  |  |
+| 2 | 5조 숀 | JEONG Taekyeong, KIM Leegyum, KIM Minseok, KIM Dong Hoo | 5 |  |  |
+| 2 | 6조 오합지졸 | OH Jihun, JANG Ayeong, CHAI Soochan | 5 |  |  |
+| 4 | 7조 나는돼지 | KIM Geonhyeon, OH Sungmin, LEE Geonwoo | 4 |  |  |
+| 5 | 2조 사인사색 | MO Geunhong, KIM Taeeun, KIM Juhyeon, KIM Minho | 3 |  |  |
+| 6 | 1조 해밀 |  | 0 |  |  |
+| 6 | 4조 치킨 |  | 0 |  |  |
 <!-- LEADERBOARD:END -->
 
 The final standings cover seven questions, worth one point each. Equal scores share a rank.
@@ -130,5 +130,5 @@ The final standings cover seven questions, worth one point each. Equal scores sh
 
 | Teaching Assistant | Email |
 |---|---|
-| 백한비 | [hanbi218@snu.ac.kr](mailto:hanbi218@snu.ac.kr) |
 | 이상훈 | [sanghoon@snu.ac.kr](mailto:sanghoon@snu.ac.kr) |
+| 백한비 | [hanbi218@snu.ac.kr](mailto:hanbi218@snu.ac.kr) |
